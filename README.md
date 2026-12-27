@@ -3,7 +3,7 @@
 An exploratory data analysis (EDA) project built in **R** to analyze student food preferences, popular meal combinations, and canteen dining trends based on campus survey responses.
 
 ## Live Interactive Dashboard
-**[View the Interactive Canteen Dashboard](https://github.io)**
+**https://shravyau9-star.github.io/CAMPUS-FOOD-COMBO-ANALYSIS-IN-R/**
 
 ## Project Files
 * `index.html` — Interactive HTML dashboard showcasing all survey visualizations and insights.
